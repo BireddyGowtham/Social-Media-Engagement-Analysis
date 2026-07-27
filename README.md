@@ -158,11 +158,8 @@ Commit changes
 
 Open a Pull Request
 
-📄 License
-
-This project is licensed under the MIT License.
-
 👤 Author
 
 Gowtham Reddy
 📧 GitHub: @BireddyGowtham
+📩 mail: bireddygowtham@gmail.com
