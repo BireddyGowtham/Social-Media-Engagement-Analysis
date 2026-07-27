@@ -4,7 +4,7 @@
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-yellow.svg)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-ML-orange.svg)
 ![Status](https://img.shields.io/badge/Project-Active-success.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
+
 
 A comprehensive **data analytics and machine learning project** focused on understanding, visualizing, and modeling **social media engagement patterns** using real-world data.
 
